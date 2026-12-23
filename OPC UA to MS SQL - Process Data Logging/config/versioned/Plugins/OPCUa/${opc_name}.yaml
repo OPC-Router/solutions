@@ -1,0 +1,21 @@
+AdvancedProperties:
+  IgnoreContinuationPointZero: false
+  ParallelSubscriptions: true
+Changed: 2026-12-22T11:18:52.4073349Z
+DatachangeV2AsyncQueueLimit: 100
+DirectCommunicationWithOwnOPCServer: false
+Endpoint: '${opc_endpoint}'
+GroupManagerTypeEnum: V2
+Id: 2612221044-549533466-A300A4AA-0000BA0A
+InstanceName: '${opc_name}'
+OpcReadMode: ForceSyncRead
+PasswordKey:
+  Key: '${opc_password}'
+  Store: internal
+PlugInTypeID: 3100
+PronubesRouteEnabled: false
+SavedInVersion: 1.7.0.374
+SecurityLevel: Username
+Username: '${opc_username}'
+_clrType:
+- inray.OPCRouter.OPCPlugIn.Config.PlugIn.OPCUaPlugInConfig, inray.OPCRouter4.OPCPlugIn

@@ -1,0 +1,16 @@
+Changed: 2026-12-22T11:27:07.5866060Z
+ConnectionInfo:
+  DataBase: '${sql_database}'
+  NotificationsSkipUserValidation: true
+  PasswordKey:
+    Key: '${sql_password}'
+    Store: internal
+  Port: ${sql_port}
+  ServerOrFileName: '${sql_server}'
+  UserName: '${sql_username}'
+Id: 2612221119-031444242-A300A4AA-0000380A
+InstanceName: '${sql_name}'
+PlugInTypeID: 36000
+SavedInVersion: 1.7.0.374
+_clrType:
+- inray.OPCRouter.DBPlugIn.Config.DBPlugInConfig, inray.OPCRouter4.DBPlugIn

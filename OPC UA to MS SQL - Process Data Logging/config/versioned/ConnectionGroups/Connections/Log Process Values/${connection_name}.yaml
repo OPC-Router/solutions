@@ -1,0 +1,135 @@
+ChangedUtcTimestamp: 2026-12-22T11:40:58.2537409Z
+ConnectionLines:
+- ItemStart: 2060130661
+  ItemStop: 1737279497
+- ItemStart: 188503118
+  ItemStop: 1683696276
+- ItemStart: 2023063168
+  ItemStop: 1195092984
+- ItemStart: 1395678964
+  ItemStop: 2065512398
+PublishedUtcTimestamp: 0001-01-01T00:00:00.0000000Z
+SavedInVersion: 1.7.0.374
+TransferObjects:
+- ChangedUTCTimestamp: 2026-12-22T11:28:15.6290000Z
+  Columns:
+  - AutoInc: true
+    DataType: Int64
+    LocalId: 740835004
+    Name: ID
+    PrimaryKey: true
+  - DefaultValue: Unknown
+    LocalId: 2065512398
+    Name: NodeName
+    Nullable: false
+  - DefaultValue: Unknown
+    LocalId: 1195092984
+    Name: ItemPath
+    Nullable: false
+  - DataType: Double
+    LocalId: 1737279497
+    Name: Value
+  - LocalId: 1683696276
+    Name: OPCQuality
+  GridSnapPixel: 18
+  Groups:
+  - Items:
+    - AutoInc: true
+      DataType: Int64
+      LocalId: 740835004
+      Name: ID
+      PrimaryKey: true
+      _clrType:
+      - inray.OPCRouter.DBPlugIn.Config.DBLogTableTOColumnDefinition, inray.OPCRouter4.DBPlugIn
+    - DefaultValue: Unknown
+      LocalId: 2065512398
+      Name: NodeName
+      Nullable: false
+      _clrType:
+      - inray.OPCRouter.DBPlugIn.Config.DBLogTableTOColumnDefinition, inray.OPCRouter4.DBPlugIn
+    - DefaultValue: Unknown
+      LocalId: 1195092984
+      Name: ItemPath
+      Nullable: false
+      _clrType:
+      - inray.OPCRouter.DBPlugIn.Config.DBLogTableTOColumnDefinition, inray.OPCRouter4.DBPlugIn
+    - DataType: Double
+      LocalId: 1737279497
+      Name: Value
+      _clrType:
+      - inray.OPCRouter.DBPlugIn.Config.DBLogTableTOColumnDefinition, inray.OPCRouter4.DBPlugIn
+    - LocalId: 1683696276
+      Name: OPCQuality
+      _clrType:
+      - inray.OPCRouter.DBPlugIn.Config.DBLogTableTOColumnDefinition, inray.OPCRouter4.DBPlugIn
+    Name: Columns
+  - Name: Filter
+    _clrType:
+    - inray.OPCRouter.DBPlugIn.Config.DbFilterCollection, inray.OPCRouter4.DBPlugIn
+  - Name: AffectedRows
+  LocalId: 1106657770
+  PlugIn: 2612221119-031444242-A300A4AA-0000380A
+  PosX: 780
+  PosY: 100
+  Table: '${sql_table}'
+  _clrType:
+  - inray.OPCRouter.DBPlugIn.Config.DBLogTableTransferObjectConfig, inray.OPCRouter4.DBPlugIn
+- ChangedUTCTimestamp: 2026-12-22T11:35:27.5340000Z
+  DefaultDatapointSettings: {}
+  GridSnapPixel: 12
+  Groups:
+  - Items:
+    - Direction: output
+      LocalId: 2060130661
+      Name: Wert
+      _clrType:
+      - inray.OPCRouter.OPCPlugIn.Runtime.OPCTransferObjectItem, inray.OPCRouter4.OPCPlugIn
+    - Direction: output
+      ItemType: QualityInt
+      LocalId: 697437969
+      Name: Quality-ID
+      _clrType:
+      - inray.OPCRouter.OPCPlugIn.Runtime.OPCTransferObjectItem, inray.OPCRouter4.OPCPlugIn
+    - Direction: output
+      ItemType: QualityString
+      LocalId: 188503118
+      Name: Quality-String
+      _clrType:
+      - inray.OPCRouter.OPCPlugIn.Runtime.OPCTransferObjectItem, inray.OPCRouter4.OPCPlugIn
+    - Direction: output
+      ItemType: Timestamp
+      LocalId: 642298721
+      Name: Wert-Zeitstempel
+      _clrType:
+      - inray.OPCRouter.OPCPlugIn.Runtime.OPCTransferObjectItem, inray.OPCRouter4.OPCPlugIn
+    - Direction: output
+      ItemType: ItemName
+      LocalId: 510074917
+      Name: Node-ID
+      _clrType:
+      - inray.OPCRouter.OPCPlugIn.Runtime.OPCTransferObjectItem, inray.OPCRouter4.OPCPlugIn
+    - Direction: output
+      ItemType: ItemNamespaceName
+      LocalId: 758128429
+      Name: Itemnamespace
+      _clrType:
+      - inray.OPCRouter.OPCPlugIn.Runtime.OPCTransferObjectItem, inray.OPCRouter4.OPCPlugIn
+    - Direction: output
+      ItemType: ItemDisplayName
+      LocalId: 1395678964
+      Name: Datenpunkt-Name
+      _clrType:
+      - inray.OPCRouter.OPCPlugIn.Runtime.OPCTransferObjectItem, inray.OPCRouter4.OPCPlugIn
+    - Direction: output
+      ItemType: ItemPath
+      LocalId: 2023063168
+      Name: Item Pfad
+      _clrType:
+      - inray.OPCRouter.OPCPlugIn.Runtime.OPCTransferObjectItem, inray.OPCRouter4.OPCPlugIn
+  LocalId: 258358372
+  OPCAddress: '${opc_browse_path}'
+  PlugIn: 2612221044-549533466-A300A4AA-0000BA0A
+  PosX: 180
+  PosY: 100
+  _clrType:
+  - inray.OPCRouter.OPCPlugIn.Config.MultiDatachangeTrigger.MultiDatachangeTriggerConfig, inray.OPCRouter4.OPCPlugIn

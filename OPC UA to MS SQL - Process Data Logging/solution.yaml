@@ -1,0 +1,143 @@
+FormatVersion: 1
+Tags:
+- OPC
+- DB
+- MDC
+DisplayName:
+  EN: OPC UA to MS SQL - Process Data Logging
+  DE: OPC UA zu MS SQL - Prozessdatenaufzeichnung
+ShortDescription:
+  EN: Log changing process values from OPC UA to Microsoft SQL Server.
+  DE: Geänderte OPC-UA-Prozesswerte in Microsoft SQL Server protokollieren.
+IconFile: icon.svg
+Parameters:
+  # Connection
+  connection_name:
+    Type: String
+    Label:
+      EN: Connection name
+      DE: Verbindungsname
+    HelpText:
+      EN: Name of the data flow.
+      DE: Name des Datenflusses.
+    Required: true
+    Default: Multi Datachange Trigger 2 DB Log
+  # OPC UA
+  opc_name:
+    Type: String
+    Label:
+      EN: OPC UA connection name
+      DE: OPC UA Verbindungsname
+    HelpText:
+      EN: Name of the plug-in instance.
+      DE: Name der Plug-in-Instanz.
+    Required: true
+    Default: Kepware Server
+  opc_endpoint:
+    Type: String
+    Label:
+      EN: OPC UA endpoint
+      DE: OPC UA Endpunkt
+    HelpText:
+      EN: Endpoint URL of the OPC UA server.
+      DE: Endpoint-URL des OPC UA Servers.
+    Required: true
+    Default: opc.tcp://host.docker.internal:49330
+  opc_username:
+    Type: String
+    Label:
+      EN: OPC UA username
+      DE: OPC UA Benutzername
+    HelpText:
+      EN: User authorized to read process values.
+      DE: Benutzer mit Leserechten.
+    Required: true
+  opc_password:
+    Type: SecretKey
+    Label:
+      EN: OPC UA password
+      DE: OPC UA Passwort
+    HelpText:
+      EN: Select a password secret from the internal store.
+      DE: Passwort-Secret aus dem internen Store wählen.
+    Required: true
+  opc_browse_path:
+    Type: String
+    Label:
+      EN: OPC UA browse path
+      DE: OPC UA Browse Path
+    HelpText:
+      EN: Full OPC address in Browsepath representation including bp= and trailing semicolon.
+      DE: Vollständige OPC-Adresse in Browsepath-Representation mit bp= und abschließendem Semikolon.
+    Required: true
+    Default: bp=Objects;
+  # MS SQL
+  sql_name:
+    Type: String
+    Label:
+      EN: SQL connection name
+      DE: SQL Verbindungsname
+    HelpText:
+      EN: Name of the SQL plug-in instance.
+      DE: Name der SQL Plug-in-Instanz.
+    Required: true
+    Default: ProductionDB
+  sql_server:
+    Type: String
+    Label:
+      EN: SQL server
+      DE: SQL Server
+    HelpText:
+      EN: Host name or IP address of the SQL Server. 
+      DE: Hostname oder IP-Adresse des SQL Servers. 
+    Required: true
+  sql_port:
+    Type: Integer
+    Label:
+      EN: SQL port
+      DE: SQL Port
+    HelpText:
+      EN: TCP port.
+      DE: TCP-Port.
+    Required: true
+    Default: 1433
+    Min: 1
+    Max: 65535
+  sql_database:
+    Type: String
+    Label:
+      EN: SQL database
+      DE: SQL Datenbank
+    HelpText:
+      EN: Existing target database.
+      DE: Vorhandene Zieldatenbank.
+    Required: true
+    Default: ProductionDB
+  sql_username:
+    Type: String
+    Label:
+      EN: SQL username
+      DE: SQL Benutzername
+    HelpText:
+      EN: User with required database and table permissions.
+      DE: Benutzer mit erforderlichen Datenbank- und Tabellenrechten.
+    Required: true
+  sql_password:
+    Type: SecretKey
+    Label:
+      EN: SQL password
+      DE: SQL Passwort
+    HelpText:
+      EN: Select a password secret from the internal store.
+      DE: Passwort-Secret aus dem internen Store wählen.
+    Required: true
+  sql_table:
+    Type: String
+    Label:
+      EN: Target table
+      DE: Zieltabelle
+    HelpText:
+      EN: Use a new table or a compatible existing table.
+      DE: Neue oder kompatible vorhandene Tabelle verwenden.
+    Required: true
+    Default: Solution_DBLogTable
